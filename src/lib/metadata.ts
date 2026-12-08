@@ -9,7 +9,7 @@ export const SITE_TAGLINE = "Clear Reporting from the Granite State.";
 export const SITE_DESCRIPTOR = "A Journal of the Granite State";
 
 export function getSiteUrl(): string {
-  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, "");
+  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "https://www.newhampshirenorth.cloud").replace(/\/+$/, "");
 }
 
 interface BuildMetadataOptions {
