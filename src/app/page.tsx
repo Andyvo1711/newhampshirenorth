@@ -45,10 +45,7 @@ function getTownArticles(limit: number): Article[] {
 
 export default function HomePage() {
   const allArticles = getAllArticles();
-  const pinned = getFeaturedArticles(1)[0];
-  const latest = pinned
-    ? [pinned, ...getLatestArticles(9).filter((article) => article.slug !== pinned.slug)].slice(0, 8)
-    : getLatestArticles(8);
+  const latest = getLatestArticles(8);
   const [reportLead, ...reportPool] = latest;
   const reportMedium = reportPool.slice(0, 2);
   const reportCompact = reportPool.slice(2, 6);
@@ -81,7 +78,7 @@ export default function HomePage() {
 
   return (
     <>
-      <ColdOpen storyCount={Math.max(latest.length, 1)} />
+      <ColdOpen storyCount={Math.max(latest.length, 1)} featured={getFeaturedArticles(1)[0]} />
       <WeatherStatement />
 
       {reportLead && reportMedium.length > 0 && reportCompact.length > 0 ? (
