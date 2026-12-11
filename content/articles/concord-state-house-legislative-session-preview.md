@@ -8,7 +8,7 @@ authorRole: "State House Reporter"
 category: "politics"
 location: "Concord"
 image: "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - State House

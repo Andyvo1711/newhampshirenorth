@@ -8,7 +8,7 @@ authorRole: "Sports Reporter"
 category: "sports"
 location: "Manchester"
 image: "https://images.unsplash.com/photo-1515703407324-5f73f1a5f2ba?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Hockey

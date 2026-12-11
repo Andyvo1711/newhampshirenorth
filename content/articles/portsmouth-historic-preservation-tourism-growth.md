@@ -8,7 +8,7 @@ authorRole: "Seacoast Correspondent"
 category: "travel"
 location: "Portsmouth"
 image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Portsmouth

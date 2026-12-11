@@ -8,7 +8,7 @@ authorRole: "State House Reporter"
 category: "new-hampshire"
 location: "Statewide"
 image: "https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Housing

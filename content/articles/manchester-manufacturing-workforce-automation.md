@@ -8,7 +8,7 @@ authorRole: "Business Reporter"
 category: "business"
 location: "Manchester"
 image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Manufacturing

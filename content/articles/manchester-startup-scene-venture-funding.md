@@ -8,7 +8,7 @@ authorRole: "Technology Reporter"
 category: "technology"
 location: "Manchester"
 image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Technology

@@ -8,7 +8,7 @@ authorRole: "Environment Reporter"
 category: "environment"
 location: "White Mountains"
 image: "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1600&q=80"
-featured: true
+featured: false
 breaking: true
 tags:
   - White Mountains

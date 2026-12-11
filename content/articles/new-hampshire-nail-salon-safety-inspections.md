@@ -8,7 +8,7 @@ authorRole: "Health & Wellness Reporter"
 category: "beauty-wellness"
 location: "Manchester"
 image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Beauty

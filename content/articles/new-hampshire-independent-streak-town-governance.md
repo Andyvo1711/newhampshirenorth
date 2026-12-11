@@ -8,7 +8,7 @@ authorRole: "Opinion Columnist"
 category: "opinion"
 location: "Statewide"
 image: "https://images.unsplash.com/photo-1524055988636-436cfa46e59e?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Opinion
