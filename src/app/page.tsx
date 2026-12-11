@@ -47,8 +47,8 @@ export default function HomePage() {
   const allArticles = getAllArticles();
   const latest = getLatestArticles(8);
   const [reportLead, ...reportPool] = latest;
-  const reportMedium = reportPool.slice(0, 2);
-  const reportCompact = reportPool.slice(2, 6);
+  const reportMedium = reportPool.slice(0, 3);
+  const reportCompact = reportPool.slice(3, 7);
 
   const nhArticles = getArticlesByCategory("new-hampshire");
   const politicsArticles = getArticlesByCategory("politics");

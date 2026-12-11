@@ -11,7 +11,7 @@ interface MorningReportProps {
 }
 
 function ReportNumber({ index }: { index: number }) {
-  return <span className="mono-label text-[11px] text-copper">REPORT {String(index).padStart(2, "0")}</span>;
+  return <span className="mono-label shrink-0 whitespace-nowrap text-[11px] text-copper">REPORT {String(index).padStart(2, "0")}</span>;
 }
 
 export default function MorningReport({ lead, medium, compact }: MorningReportProps) {
@@ -57,24 +57,25 @@ export default function MorningReport({ lead, medium, compact }: MorningReportPr
             </div>
           </Link>
 
-          <div className="flex flex-col gap-8 border-t border-line-dark pt-8 lg:border-t-0 lg:pt-0">
+          <div className="flex flex-col justify-between gap-8 divide-y divide-line-dark border-t border-line-dark pt-8 lg:border-t-0 lg:pt-0 [&>*:not(:first-child)]:pt-8">
             {medium.map((article, i) => (
-              <Link key={article.slug} href={`/article/${article.slug}`} className="group grid grid-cols-[128px_1fr] gap-4">
+              <Link key={article.slug} href={`/article/${article.slug}`} className="group grid grid-cols-[minmax(120px,200px)_1fr] gap-5">
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-granite/40">
                   <SafeImage
                     src={article.image}
                     alt={article.title}
                     fill
-                    sizes="128px"
+                    sizes="200px"
                     className="object-cover transition duration-700 group-hover:scale-105"
                   />
                 </div>
                 <div>
                   <ReportNumber index={i + 2} />
-                  <h4 className="mt-1 font-serif text-lg leading-snug text-frost transition group-hover:text-amber">
+                  <h4 className="mt-1 font-serif text-xl leading-snug text-frost transition group-hover:text-amber">
                     {article.title}
                   </h4>
-                  <p className="mono-label mt-2 text-[10px] text-mist">{formatDateShort(article.date)}</p>
+                  <p className="mt-2 line-clamp-3 font-sans text-sm leading-relaxed text-frost/65">{article.excerpt}</p>
+                  <p className="mono-label mt-3 text-[10px] text-mist">{formatDateShort(article.date)}</p>
                 </div>
               </Link>
             ))}
@@ -86,7 +87,7 @@ export default function MorningReport({ lead, medium, compact }: MorningReportPr
             {compact.map((article, i) => (
               <li key={article.slug} className="py-4 sm:px-6 sm:py-0 first:sm:pl-0">
                 <Link href={`/article/${article.slug}`} className="group flex items-start gap-3">
-                  <ReportNumber index={i + 4} />
+                  <ReportNumber index={i + 5} />
                   <span className="font-sans text-sm leading-snug text-frost/85 transition group-hover:text-amber">
                     {article.title}
                   </span>
