@@ -99,8 +99,10 @@ export default async function ArticlePage({ params }: PageProps) {
         </div>
       </header>
 
-      <div className="relative aspect-[16/9] w-full overflow-hidden bg-granite/30">
-        <SafeImage src={article.image} alt={article.title} fill priority sizes="100vw" className="object-cover" />
+      <div className="mx-auto mt-8 w-full max-w-4xl px-4 sm:px-6">
+        <div className="relative aspect-[16/9] w-full overflow-hidden bg-granite/30">
+          <SafeImage src={article.image} alt={article.title} fill priority sizes="(min-width: 896px) 896px, 100vw" className="object-cover" />
+        </div>
       </div>
 
       <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:py-14">
