@@ -16,6 +16,9 @@ tags:
   - Child Safety
   - Attorney General
 ---
-Attorney General John Formella announced October 23 that New Hampshire is joining a bipartisan coalition of 40 attorneys general in filing a notice in the bankruptcy of Character Technologies, the company behind Character.AI. The filing raises concerns about the company's safety and privacy practices and asks for protections for children and consumers in any sale of its business or assets.
 
-"A company's bankruptcy or sale should not put that information at risk or weaken protections for families," Formella said.
+Attorney General John Formella announced on October 23 that New Hampshire is joining a bipartisan coalition of 40 attorneys general in filing a notice in the bankruptcy proceedings of Character Technologies, the company behind the popular chatbot Character.AI. The court filing identifies serious concerns about the company's safety and privacy practices and calls for protections for children and consumers in any sale of the company's business or assets.
+
+"Granite Staters deserve to know that their personal information is protected, especially when it involves sensitive conversations with their children," Formella said. "A company's bankruptcy or sale should not put that information at risk or weaken protections for families."
+
+Character.AI is a chatbot platform that lets users interact with AI-powered characters designed to mimic human conversation and relationships, including fictional and celebrity personas and characters aimed at children. The filing is among several steps New Hampshire has taken on children's online safety, including a $224 million settlement with Meta and a call for Congress to pass the Kids Online Safety Act.

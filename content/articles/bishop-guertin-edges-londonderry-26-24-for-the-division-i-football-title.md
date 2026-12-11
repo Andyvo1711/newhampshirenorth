@@ -15,4 +15,7 @@ tags:
   - Bishop Guertin
   - Londonderry
 ---
-Bishop Guertin won the New Hampshire Division I football championship, beating Londonderry 26-24 in the title game, according to a December 9 New England regional ranking from Sports Illustrated's high school coverage. Londonderry finished 11-2 and was the runner-up. The report did not provide a game recap.
+
+Bishop Guertin won the New Hampshire Division I football championship, beating Londonderry 26-24 in the title game, according to a December 9 New England regional ranking from Sports Illustrated's high school coverage. Londonderry finished 11-2 as the runner-up.
+
+Bishop Guertin is in Nashua. The ranking report, which lists Londonderry's loss to Bishop Guertin at 26-24, did not provide a game recap, and this account relies on that report.

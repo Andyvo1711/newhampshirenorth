@@ -15,8 +15,9 @@ tags:
   - Rankings
   - Law Enforcement
 ---
-For another year, New Hampshire tops the nation for public safety in U.S. News & World Report's 2026 Best States rankings. Gov. Kelly Ayotte and law enforcement leaders marked the ranking on July 28.
 
-Ayotte credited first responders and pointed to measures including a revised bail system, stronger protections for victims of crimes such as domestic violence and human trafficking, and restored retirement benefits for first responders. Hillsborough County Sheriff Brian Newcomb said the work "is never done."
+New Hampshire again tops the nation for public safety in U.S. News & World Report's 2026 Best States rankings. Gov. Kelly Ayotte and law enforcement leaders marked the ranking on July 28, the same day the state was named best for economic opportunity.
 
-The same rankings put New Hampshire first for economic opportunity, according to the governor's office.
+Ayotte credited first responders and pointed to measures including a revised bail system, stronger protections for victims of domestic violence and human trafficking, and restored retirement benefits for first responders. "We'll continue these efforts to ensure New Hampshire remains #1," she said. Hillsborough County Sheriff Brian Newcomb said the work "is never done," while Pelham Police Chief Anne Perriello pointed to the stronger bail law, stricter penalties for refusing a DUI test, and protections for crime victims. Brian Ryll, president of the Professional Fire Fighters of New Hampshire, cited restored retirement benefits and expanded access to cancer screenings.
+
+The Granite State was ranked sixth overall in the rankings. Not everyone agrees on what drives the result, and advocates note that domestic violence remains a serious problem: in October the state's Domestic Violence Fatality Review Committee reported that 44 people died of domestic violence in New Hampshire from 2022 through 2025.

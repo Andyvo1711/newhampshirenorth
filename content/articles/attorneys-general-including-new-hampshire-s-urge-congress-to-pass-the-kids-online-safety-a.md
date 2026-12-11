@@ -15,4 +15,7 @@ tags:
   - Child Safety
   - Congress
 ---
-Attorney General John Formella and a bipartisan coalition urged Congress on November 12 to pass the Kids Online Safety Act. The call followed the $17.1 billion Meta settlement in which New Hampshire stands to receive up to $224 million and Meta must add child-safety features on Instagram and Facebook.
+
+Attorney General John Formella and a bipartisan coalition of attorneys general urged Congress on November 12 to pass the Kids Online Safety Act, federal legislation aimed at protecting minors on social media and other online platforms.
+
+New Hampshire has been at the forefront of efforts to hold technology companies accountable. In September the state announced it would receive up to $224 million from a $17.1 billion multistate settlement with Meta, which must add child-safety features on Instagram and Facebook. In October, Formella joined 40 attorneys general in the Character.AI bankruptcy case seeking protections for children and consumers. Gov. Kelly Ayotte said the state will also examine laws to protect children online.

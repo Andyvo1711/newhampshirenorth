@@ -15,8 +15,11 @@ tags:
   - Attorney General
   - Election Day
 ---
-Attorney General John Formella released a report on the Election Day operations his office ran on November 3. A team of more than 50 attorneys, investigators and staff from the Attorney General's Office, the Secretary of State's Office and other state agencies went to polling locations across the state.
 
-The inspectors were scheduled to visit every polling place and complete a detailed checklist while working with local election officials to resolve any issues. The Attorney General's election hotline received about 277 calls over the day, each assigned to an attorney for resolution.
+Attorney General John Formella released a report on his office's Election Day operations for November 3. A team of more than 50 attorneys, investigators and staff from the Attorney General's Office, the Secretary of State's Office and other state agencies deployed to polling locations across the state, and the team was scheduled to visit every polling place. Each inspector completed a detailed checklist and worked with local election officials to resolve any issues.
 
-Formella credited the thousands of local election officials who ran the vote. The attorney general's primary role, his office said, is to support and assist them.
+The Attorney General's Election Hotline received approximately 277 calls during the day. Each call was assigned to an attorney, and the majority of issues were resolved that day by working directly with local election officials. Calls primarily involved questions and concerns about high voter turnout, activity at polling places and electioneering. Callers raised questions about long lines, high volumes of voters and the registration of new voters at polling locations. The office also received questions and complaints about electioneering at or near polling places, which were addressed in coordination with local moderators.
+
+Formella credited "the extraordinary efforts of thousands of local election officials" and said the state's "longstanding model of local control at the polls allows moderators to address issues directly and effectively within their communities."
+
+The office reported receiving no credible allegations of election interference. It also said it received no hotline complaints about celebrities appearing at polling locations in connection with Turning Point Action activities, and no complaints concerning federal Department of Justice or congressional election observers present in New Hampshire.

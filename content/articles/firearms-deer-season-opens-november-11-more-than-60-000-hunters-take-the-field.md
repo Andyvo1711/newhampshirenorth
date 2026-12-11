@@ -15,6 +15,9 @@ tags:
   - Hunting
   - Safety
 ---
-The regular firearms deer season opened November 11 in New Hampshire, a major day for the state's more than 60,000 hunters. The season runs through December 6 in most of the state; in Wildlife Management Unit A, the northernmost, it closes November 29.
 
-Successful hunters can register their harvest online. Fish and Game reminds everyone heading afield to wear blaze orange.
+The regular firearms deer season opened November 11 in New Hampshire, a major day for the state's more than 60,000 hunters. The season runs through December 6 in most of the state, and closes November 29 in Wildlife Management Unit A, the northernmost.
+
+Successful hunters have the option of registering their harvest online, though to allow collection of biological data, online registration was not available for the first three days, November 11 through 13, when deer had to be registered in person at a station. Fish and Game reminded hunters not to use urine-based lures, which can spread chronic wasting disease, a neurological disorder that is always fatal to white-tailed deer and moose. Synthetic lures are recommended, and whole deer carcasses cannot be brought into New Hampshire from any jurisdiction with documented CWD.
+
+Everyone heading afield, including hikers, should wear blaze orange. The department's guidance for sharing the forest also advises sticking to established trails, hiking at midday and mid-week, making noise, and putting orange on dogs.

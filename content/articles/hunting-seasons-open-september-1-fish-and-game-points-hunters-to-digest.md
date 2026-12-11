@@ -15,6 +15,9 @@ tags:
   - Fish and Game
   - Wildlife
 ---
-New Hampshire's fall hunting seasons opened September 1 with black bear and gray squirrel seasons, Fish and Game announced August 18. Archery seasons for turkey and white-tailed deer began September 15, and the statewide resident Canada goose hunt ran September 1 through 25.
 
-Details, including dates, bag limits and check stations, are in the New Hampshire Hunting and Trapping Digest, available free at Fish and Game headquarters and from license agents.
+New Hampshire's fall hunting seasons began September 1 with black bear and gray squirrel, Fish and Game announced August 18. Archery seasons for turkey and white-tailed deer began September 15, and the statewide resident Canada goose hunt ran September 1 through 25.
+
+Deer hunters look forward to the opening day all year. The 2026 schedule includes archery September 15 to December 15 (ending December 8 in Wildlife Management Unit A), a youth deer weekend October 24-25, muzzleloader season October 31 to November 10, and the regular firearms season November 11 to December 6 (ending November 29 in WMU A). Additional bear hunting opportunities continue, including a second bear in certain units with an extra tag, and shotgun turkey season runs seven days from October 12 to 18 in select units.
+
+Details, including bag limits and check stations, are in the New Hampshire Hunting and Trapping Digest, available free at Fish and Game headquarters and from license agents, or at eregulations.com/newhampshire/hunting. The department also publishes harvest and small-game summary reports online.

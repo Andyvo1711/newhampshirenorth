@@ -15,4 +15,5 @@ tags:
   - Festival
   - Film
 ---
-The 2026 New England Animation Festival ran Friday, November 20, through Saturday, November 21, with finalists screened on both days and winners announced at the November 21 show, according to an NHPR community calendar listing. Tickets were $10 or $9.
+
+The 2026 New England Animation Festival ran from Friday, November 20, through Saturday, November 21, according to an NHPR community calendar listing. The two-day competition screened finalists on both days, with winners announced at the Saturday evening show. Tickets were $10, or $9 for discounted admission.

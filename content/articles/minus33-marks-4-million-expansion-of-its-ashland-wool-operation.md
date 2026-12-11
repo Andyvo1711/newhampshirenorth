@@ -16,8 +16,13 @@ tags:
   - Manufacturing
   - Wool
 ---
-Merino wool apparel maker Minus33 and its parent company L.W. Packard marked an expansion in Ashland with a ribbon-cutting led by Gov. Kelly Ayotte on October 27. New Hampshire Business Review describes the project as a $4 million expansion financed in-house.
 
-The company acquired the former Freudenberg NOK Sealing Technologies property on Main Street, a 15,000-square-foot building that is expected to double its U.S. manufacturing footprint. The space will be used for office and delivery operations and will add room to make hats and scarves. Employment is expected to grow from about two dozen to 40.
+Merino wool apparel maker Minus33 and its parent company L.W. Packard marked an expansion in Ashland with a ribbon-cutting on October 27 led by Gov. Kelly Ayotte. New Hampshire Business Review describes the project as a roughly $4 million expansion financed in-house.
 
-One trade report says the building is set to open in early 2027, so the facility may not yet be fully operating.
+The new 15,000-square-foot building roughly doubles the family-owned company's manufacturing footprint in the U.S. and is set to open in early 2027. It will house office space and a new delivery facility, freeing room in the company's current building for additional manufacturing. That will support the launch of American-made merino wool hats and scarves, joining Minus33's U.S.-made socks. The expansion will increase employment from about two dozen to 40 people.
+
+Minus33 is a fifth-generation New Hampshire company that has made wool products in Ashland since 1916 and is marking 110 years in business. It produces roughly 180 products, including base layers, socks, headwear, gloves and blankets, and has posted double-digit sales growth for three consecutive years, driven by its direct-to-consumer website, an Amazon storefront and retailers nationwide.
+
+"The secret to 110 years in business is making products you're proud of and hiring great people," said Lawson Glidden, the company's fifth-generation owner and president. "We're proud to invest in Ashland and continue to do business here, hire here."
+
+Ayotte said manufacturing is "an important part of our state's history and our economy, and family businesses like this one are a big part of what makes New Hampshire special." The company previously acquired the former Freudenberg NOK Sealing Technologies property on Main Street.

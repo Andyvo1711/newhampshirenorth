@@ -15,6 +15,9 @@ tags:
   - AI
   - NHPR
 ---
-NHPR and the New England News Collaborative launched "Awaiting Data" in October, a series on why New England has not seen the large AI data center boom taking place elsewhere in the U.S., and what the region is doing to prepare.
 
-Data Center Map lists 10 data centers in New Hampshire, most clustered in Manchester, and none in Merrimack County. State officials are divided: some lawmakers say New Hampshire should not stand in the way of development, while Gov. Kelly Ayotte has said she opposes siting a data center in the state.
+NHPR and the New England News Collaborative launched "Awaiting Data" in mid-October, a series examining why New England has not seen the AI data center boom taking place elsewhere in the United States, and what the region is doing to prepare. "Huge data centers are going up across the US with the growth of AI," the series introduction says, "but not so much here in New England. Many want to keep it that way."
+
+There are currently 10 data centers in New Hampshire, according to the tracking platform Data Center Map, and the greatest concentration is in Manchester. None are in Merrimack County so far. The series comes as Bow considers a proposed 350-megawatt project at the former Merrimack Station coal plant.
+
+State officials are divided. Some lawmakers say New Hampshire should not stand in the way of development; Gov. Kelly Ayotte says she opposes putting a data center in the state and plans to propose a moratorium in her 2027 budget. The series also covers local resistance, including moratoriums in Nottingham and a ban in Canterbury.

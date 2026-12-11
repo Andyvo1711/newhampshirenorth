@@ -15,4 +15,5 @@ tags:
   - Concord
   - Family
 ---
-A free Fall Festival ran from 10 a.m. to 3 p.m. on Saturday, October 17, at the CCBA Witherell Recreation Center, with pumpkin decorating, fall-themed treats and face painting.
+
+A free Fall Festival ran from 10 a.m. to 3 p.m. on Saturday, October 17, at the CCBA Witherell Recreation Center in Concord, with pumpkin decorating, fall-themed treats and face painting, according to NHPR's weekend listings. The same day, downtown Keene held its pumpkin festival.

@@ -15,8 +15,11 @@ tags:
   - Layoffs
   - Healthcare
 ---
-Dartmouth Health announced on September 15 that it will lay off 124 employees and eliminate 303 open positions, 427 positions in all, at Dartmouth Hitchcock Medical Center and the Dartmouth Hitchcock Clinics Southern Region.
 
-The system said operating expenses had grown 12 percent, outpacing patient revenues, and it had already reported a $63.5 million deficit in the first half of the year. Later in the fall, it laid off 51 more employees in health information management as it outsourced the function, and said further positions would end around January 10, 2027, in a move to Conifer Health Solutions.
+Dartmouth Health announced on September 15 that it laid off 124 employees and eliminated 303 open positions, 427 positions in all, across Dartmouth Hitchcock Medical Center in Lebanon and the Dartmouth Hitchcock Clinics Southern Region. Of the 124 layoffs, 113 were at the medical center, which has just over 10,000 positions. The system, the state's largest private employer, said the move would "improve long-term sustainability."
 
-A December 3 report put Dartmouth Health's unaudited fiscal 2026 operating loss at $76.42 million. CEO Dr. Joanne Conroy, who has led the system since 2017, will retire next summer.
+The system said operating expenses had grown 12 percent, outpacing patient revenues. "Labor, supply and drug costs continue to rise, while insurance companies are paying less and taking longer to pay," officials said. It had previously reported a $63.5 million deficit. The changes included restructuring executive and administrative roles and eliminating select programs, including Tele-ICU and Tele-ED, which Dartmouth Health said were not sustainable at their current scale without outside funding, and the New England Alliance for Health, established in 2009.
+
+CEO Dr. Joanne Conroy said the decision to eliminate a position or program "does not diminish the value of the work these colleagues have done." The system said it does not expect the changes to negatively affect patients. The state Department of Labor said the layoffs did not reach the 250-employee threshold that triggers a WARN notice.
+
+Later in the fall Dartmouth Health laid off 51 more employees in health information management as it outsources the function to Conifer Health Solutions, and on December 3 NHPR reported an unaudited fiscal 2026 operating loss of $76.42 million. Conroy, CEO since 2017, will retire next summer.

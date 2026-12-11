@@ -15,4 +15,7 @@ tags:
   - Thanksgiving
   - DHHS
 ---
-With the holidays approaching, the Department of Health and Human Services issued food safety tips for Granite Staters on November 25.
+
+With the holiday season approaching, the Department of Health and Human Services issued food safety tips for Granite Staters on November 25, ahead of Thanksgiving. The department publishes seasonal guidance each year to help prevent foodborne illness.
+
+The advisory came as the state also announced increased impaired-driving patrols for the holiday, a reminder to plan a sober ride home.

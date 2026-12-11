@@ -15,4 +15,5 @@ tags:
   - Portsmouth
   - Strawbery Banke
 ---
-The New England BIPOC Festival ran from noon to 4 p.m. on Sunday, October 25, at Strawbery Banke Museum in Portsmouth, according to NHPR's October event listings.
+
+The New England BIPOC Festival ran from noon to 4 p.m. on Sunday, October 25, at Strawbery Banke Museum in Portsmouth, according to NHPR's October event listings. The free festival is part of the museum's programming, which includes historic houses and gardens in the city's Puddle Dock neighborhood.

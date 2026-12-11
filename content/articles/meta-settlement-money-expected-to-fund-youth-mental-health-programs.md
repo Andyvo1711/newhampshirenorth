@@ -15,4 +15,9 @@ tags:
   - Mental Health
   - Youth
 ---
-Attorney General John Formella said New Hampshire plans to use most of its share of the $17.1 billion Meta settlement for youth mental health programs, though it was too early to give specifics. The state could receive up to $224 million in ten installments, subject to court approval, with part of the amount depending on other social media companies.
+
+Attorney General John Formella said on August 26 that New Hampshire plans to use most of its share of a $17.1 billion multistate settlement with Meta for youth mental health programs, though it was too early to give specifics. The state could receive up to $224 million, paid in ten installments, and the settlement still needs a judge's approval.
+
+The case alleged Instagram and Facebook were built with addictive features that harmed young people. As part of the agreement, Meta would add limits for teens that parents can override, including a default two-hour daily time limit, blocking from midnight to 6 a.m., and notification muting during school hours.
+
+The state's youth mental health indicators have been improving: the 2025 Youth Risk Behavior Survey found persistent sadness fell to 34 percent from 44.2 percent in 2021.

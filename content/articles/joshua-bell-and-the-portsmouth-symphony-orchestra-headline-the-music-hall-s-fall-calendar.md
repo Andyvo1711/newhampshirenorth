@@ -15,6 +15,7 @@ tags:
   - Portsmouth
   - Concerts
 ---
-The Historic Theater at The Music Hall in Portsmouth lists a concert by violinist Joshua Bell with the Portsmouth Symphony Orchestra on September 20, 2026, followed by a UB40 show on September 22, according to venue listings. A run of Mary Poppins is listed for December.
 
-Ticketing aggregators' schedules can change, so patrons are advised to confirm dates with the theater.
+The Historic Theater at The Music Hall in Portsmouth listed a concert by violinist Joshua Bell with the Portsmouth Symphony Orchestra on September 20, followed by a UB40 show on September 22, according to venue and ticketing listings. A run of Mary Poppins is listed for December.
+
+The Music Hall, in downtown Portsmouth, also hosted the Seacoast LitFest in June, headlined by Jenna Bush Hager, and its season includes concerts, films and theater. Because listings can change, patrons are advised to confirm dates with the theater.

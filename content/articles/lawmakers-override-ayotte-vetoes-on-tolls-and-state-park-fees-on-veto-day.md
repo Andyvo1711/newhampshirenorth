@@ -16,8 +16,13 @@ tags:
   - State Parks
   - Legislature
 ---
-The New Hampshire House and Senate met on August 19 for Veto Day to take up 31 of the 33 bills Gov. Kelly Ayotte vetoed this year, a record for a governor facing a Legislature controlled by her own party.
 
-Lawmakers overrode her veto of the 10-year transportation plan, which includes the first toll increase for non-New Hampshire drivers in 19 years. They also overrode her veto of a separate bill requiring state parks to charge non-resident visitors double what residents pay.
+The New Hampshire House and Senate met on August 19 for Veto Day to take up 31 of the 33 bills Gov. Kelly Ayotte vetoed this year, a record for a governor facing a Legislature controlled by her own party. Two overrides stood out for their effect on visitors and residents alike.
 
-Not every effort succeeded. An overlapping transportation bill, Senate Bill 627, failed to reach the two-thirds support needed. Ayotte's vetoes of three nearly identical "bathroom bills" also stand.
+Lawmakers overrode her veto of the 10-year transportation plan, which includes the first toll increase for non-New Hampshire drivers in 19 years. Under the new law, taking effect January 1, cars without a New Hampshire E-ZPass will be billed $2 instead of $1 when they pass through tolls. Drivers can still get a New Hampshire E-ZPass even if they do not live in the state. Ayotte had said she wanted to make New Hampshire "affordable for all and a destination for tourists in the region."
+
+They also overrode her veto of a separate bill requiring state parks to charge non-resident visitors double what New Hampshire residents pay.
+
+Not every attempt succeeded. An overlapping transportation bill, Senate Bill 627, failed to win the two-thirds support needed. Ayotte's vetoes of three nearly identical "bathroom bills" also stand. The governor's veto record surprised some observers because her party controlled both chambers; she vetoed several bills favored by social conservatives, including measures related to school book removals.
+
+The overrides came at a moment when the state's tourism officials were already watching Canadian visits, which have lagged. The new toll and parks policies, along with a December 1 change giving drivers without a transponder 14 days to pay tolls online, will shape how out-of-state visitors experience the state in 2027.

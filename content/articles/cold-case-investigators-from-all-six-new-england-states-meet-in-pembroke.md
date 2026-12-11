@@ -15,8 +15,9 @@ tags:
   - State Police
   - Attorney General
 ---
-The New Hampshire Cold Case Unit hosted investigators from all six New England states for a one-day seminar at the Pembroke National Guard Readiness Center on September 18.
 
-Attorney General John Formella and State Police Colonel Mark Hall said the event focused on sharing strategies and strengthening cooperation on complex, long-unsolved cases. Gov. Kelly Ayotte and Formella gave opening remarks and a keynote.
+The New Hampshire Cold Case Unit hosted investigators from all six New England states at the 2026 New Hampshire Cold Case Seminar on September 18 at the Pembroke National Guard Readiness Center, the Attorney General's office and State Police announced. Gov. Kelly Ayotte and Attorney General John Formella gave opening remarks and a keynote.
 
-"Achieving full participation from every New England state at this year's seminar is a testament to the shared dedication across our region," Formella said.
+"Achieving full participation from every New England state at this year's seminar is a testament to the shared dedication across our region to solving these challenging cases," Formella said. "When we pool our expertise, leverage emerging technologies, and break down jurisdictional barriers, we significantly increase our ability to uncover new leads and bring closure to families who have waited far too long."
+
+The agenda included presentations from the state Office of the Chief Medical Examiner on unidentified human remains and historical cases, cold case studies from the FBI Boston Cold Case Team, presentations on technologies including genetic genealogy tools, and case reviews by state prosecutors and investigators. The unit was expanded in 2025 with full-time Department of Justice investigators.

@@ -15,6 +15,9 @@ tags:
   - Jobs
   - Taxes
 ---
-NHPR's October 29 story asked who benefits when massive AI data centers come to town. Earlier, on September 7, NHPR reported that union electricians welcome the data center boom because of the construction work it brings.
 
-Opponents in New Hampshire point to effects on electricity ratepayers and the environment, issues that have dominated the debate in Bow.
+NHPR's October 29 report asked who benefits when massive AI data centers come to town, examining the tax revenue, construction jobs and operating costs that accompany a project. The story followed a September 7 report that union electricians welcome the data center boom because of the construction work it brings.
+
+In Bow, where the closed Merrimack Station could host a data center, selectboard chair Kip McDaniel has said a project could be "an absolute game changer" for the town's tax base, as the plant was once a major source of tax revenue. Residents who spoke against the idea said they were "not willing to trade lower taxes" for it. Opponents also cite effects on electricity ratepayers and the environment.
+
+Gov. Kelly Ayotte has said she opposes siting a data center in the state, in part because of the effect on ratepayers.

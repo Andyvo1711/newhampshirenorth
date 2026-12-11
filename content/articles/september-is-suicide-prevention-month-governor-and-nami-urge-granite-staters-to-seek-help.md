@@ -15,6 +15,9 @@ tags:
   - NAMI
   - 988
 ---
-Gov. Kelly Ayotte recognized September as Suicide Prevention Month at a press conference hosted by NAMI New Hampshire on September 3, highlighting progress on access to mental health and crisis services and urging people who are struggling to seek help.
 
-NAMI New Hampshire executive director Susan Stearns said the isolating nature of a suicide crisis makes it important to share stories and reduce stigma. The 988 Suicide and Crisis Lifeline is available by call or text.
+Gov. Kelly Ayotte recognized September as Suicide Prevention Month at a press conference hosted by NAMI New Hampshire on September 3, with mental health advocates, providers and state officials. Speakers highlighted progress in strengthening access to crisis and mental health services and urged anyone who is struggling to seek help.
+
+"Mental health impacts every Granite Stater in some way," Ayotte said. "If you or someone you know is struggling, please reach out for help." Susan Stearns, executive director of NAMI New Hampshire, said she knows firsthand how overwhelming and isolating a suicide crisis can feel, and that sharing stories can reduce stigma.
+
+The 988 Suicide and Crisis Lifeline is available by call or text 24 hours a day. In late September the state announced more than $2 million in federal grants to sustain 988 and support mental health services for pregnant and postpartum women.

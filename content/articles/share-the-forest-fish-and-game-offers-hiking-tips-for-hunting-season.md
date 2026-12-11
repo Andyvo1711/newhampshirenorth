@@ -15,6 +15,9 @@ tags:
   - Hiking
   - Fish and Game
 ---
-New Hampshire Fish and Game published tips for hikers and other outdoor visitors during hunting season on September 23. Fall seasons began September 1, and many firearms seasons are short, so knowing the dates in a given area helps.
 
-The regular firearms deer season opened November 11 and runs through December 6 in most of the state, with Wildlife Management Unit A closing November 29. More than 60,000 hunters take part, and the department urges everyone in the woods to wear blaze orange.
+New Hampshire Fish and Game published tips for hikers and outdoor visitors on September 23, noting that autumn is a perfect time to be in the woods: leaves are changing, the weather is cooler and the biting bugs are gone. Fall hunting seasons began September 1, and the department urges everyone to be aware of their surroundings.
+
+Its advice: know the hunting season dates in your area by checking the Hunting and Trapping Digest, since many firearms seasons are short. Pick the right trail, because hunters generally avoid heavily used hiking paths and are situated deeper in the woods. Pick the right time, as legal hunting hours run from half an hour before sunrise to half an hour after sunset and most hunting takes place on weekends, so midday and mid-week hikes are best. Wear hunter orange, including an orange hat, vest or shirt, and put some on the dog and keep it leashed. Make some noise by talking, singing or whistling, and consider a bell on your dog's collar.
+
+The regular firearms deer season ran November 11 through December 6 in most of the state, and more than 60,000 hunters take part each year.

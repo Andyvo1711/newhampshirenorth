@@ -15,4 +15,7 @@ tags:
   - Grants
   - Maternal Health
 ---
-New Hampshire has received more than $2 million in federal grants to expand behavioral health crisis support and mental health services, Gov. Kelly Ayotte and DHHS Commissioner Lori Weaver announced September 28. The grants sustain the 988 Lifeline and support initiatives for pregnant and postpartum women experiencing mental health or substance use challenges.
+
+New Hampshire has received more than $2 million in federal grants to expand behavioral health crisis support and mental health services, Gov. Kelly Ayotte and Health and Human Services Commissioner Lori Weaver announced on September 28. The grants provide funding for the state's 988 Lifeline and support initiatives for pregnant and postpartum women experiencing mental health or substance use challenges.
+
+"Strengthening our mental health system is critical to building a healthier future for all of New Hampshire," Ayotte said. "I'm pleased to see more than $2 million in federal funding come to our state so we can continue to sustain the 988 Lifeline and ensure pregnant women and new moms get the mental health care they need." The state has also invested in Rapid Response and its Children's System of Care.

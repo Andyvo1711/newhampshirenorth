@@ -15,6 +15,9 @@ tags:
   - Paper Mills
   - Bennington
 ---
-Monadnock Paper Mills, the Bennington manufacturer, has been sold, NHPR reported on November 27. The mill has long been a major local employer.
 
-In October, a related company, Monadnock Non-Wovens in Pennsylvania, which had been started by Richard Verney and was owned by the family, was sold to Cincinnati-based Precision Products Group. Terms of the Bennington deal were not detailed in the report reviewed.
+Monadnock Paper Mills, the longtime Bennington manufacturer, has been sold, NHPR reported on November 27. The mill has been a major local employer and one of the few remaining paper makers in the state.
+
+The sale follows another in October, when Monadnock Non-Wovens in Pennsylvania, a sister company started by Richard Verney and owned by the family, was sold to Precision Products Group, a Cincinnati-based manufacturer. Terms of the Bennington sale were not detailed in the report reviewed.
+
+New Hampshire's paper industry has contracted for decades, and the sale of the mill adds to a year of changes in the state's manufacturing sector, which included a Sturm, Ruger plant job-cut announcement in February and the planned closure of the Anheuser-Busch brewery in Merrimack.

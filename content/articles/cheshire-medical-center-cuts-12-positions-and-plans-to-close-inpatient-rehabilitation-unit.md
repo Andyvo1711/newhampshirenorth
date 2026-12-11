@@ -15,6 +15,9 @@ tags:
   - Hospitals
   - Cheshire Medical Center
 ---
-Cheshire Medical Center in Keene said it is cutting 12 positions and plans to close its inpatient rehabilitation unit, according to a late-September report by NHPR.
 
-The move follows a wave of cost pressures at New Hampshire health systems this fall, including the layoffs announced at Dartmouth Health in mid-September.
+Cheshire Medical Center in Keene said it is cutting 12 positions and plans to close its inpatient rehabilitation unit, according to a September 27 report by NHPR. Cheshire is a member of the Dartmouth Health system and the region's primary hospital.
+
+The announcement came less than two weeks after Dartmouth Health said it had laid off 124 employees and eliminated 303 open positions at Dartmouth Hitchcock Medical Center and the Dartmouth Hitchcock Clinics Southern Region. Both moves reflect cost pressures facing health systems, with labor, supply and drug costs rising while insurers pay less and take longer to pay.
+
+Closing an inpatient rehabilitation unit means patients recovering from strokes, injuries or surgeries who need intensive in-hospital therapy may need to travel farther for that care. Details about transfers and timing were not included in the report reviewed.

@@ -16,8 +16,13 @@ tags:
   - U.S. Senate
   - Election 2026
 ---
-Democratic U.S. Rep. Chris Pappas of Manchester won New Hampshire's open U.S. Senate seat on November 3, defeating Republican John E. Sununu. The Associated Press called the race, and Sununu conceded on election night.
 
-With results still coming in at 9:50 p.m., Pappas led with about 57 percent of the vote to Sununu's 40 percent. The seat opened when Sen. Jeanne Shaheen decided to retire. Republicans had recruited Sununu in hopes of flipping the seat, making New Hampshire one of the few states where Democrats were considered truly at risk.
+Democratic U.S. Rep. Chris Pappas defeated former U.S. Sen. John E. Sununu on November 3, keeping a critical open Senate seat in Democratic hands. The race to replace three-term Democratic Sen. Jeanne Shaheen was one of a handful nationally that could determine control of the chamber. At 9:50 p.m., Pappas led about 57 percent to 40 percent, and Sununu conceded that night.
 
-Pappas tied Sununu to President Trump, who endorsed him in the Republican primary, while Sununu tried to keep his distance from the president. With the win, Pappas is set to become the first openly gay man to serve in the U.S. Senate. Figures cited here are early-night results; certified totals may differ.
+The contest featured two candidates who each tried to tap into anti-establishment anger from the inside. Sununu railed against "career politicians" even though he served three terms in the U.S. House and one in the Senate before Shaheen ousted him in 2008. Pappas, 46, who has represented the 1st Congressional District since 2019, told voters "our country is ready for change" while seeking to remain in Washington. New Hampshire has not elected a Republican to Congress since 2010 and has voted for Democrats for president since 2004, though Republicans have dominated at the state level in recent years.
+
+Pappas grew up working in his family's Manchester restaurant, which opened in 1917 and claims to have invented chicken tenders. He served as a state lawmaker, county treasurer and executive councilor before Congress. He repeatedly sought to link Sununu to President Trump, who endorsed Sununu even though Sununu once called him a loser. "This election is about Team New Hampshire versus Team Trump," Pappas said in the campaign's closing stretch.
+
+Sununu, 62, comes from a family synonymous with New Hampshire Republican politics: his father and his younger brother, Chris Sununu, both served as governor. Critics said he left his first name off campaign signs in hopes voters would confuse him with his popular brother. He defeated former Sen. Scott Brown and a handful of other candidates in the Republican primary.
+
+With the win, Pappas will become the first openly gay man to serve in the U.S. Senate. "Our country is ready for change," he said, and the "time for a new generation of leadership" had arrived. Figures here are from election night; certified totals may differ.

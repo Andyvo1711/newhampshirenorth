@@ -15,4 +15,7 @@ tags:
   - Flags
   - Tribute
 ---
-Gov. Kelly Ayotte directed flags on public buildings and grounds in New Hampshire to be lowered to half-staff in memory of Dolly Parton, following a presidential order. Flags were to remain lowered until 6 p.m. on Tuesday, September 1. Parton's family announced she died in Nashville at age 80.
+
+Gov. Kelly Ayotte directed flags on public buildings and grounds in New Hampshire to be lowered to half-staff in memory of Dolly Parton, following a presidential order. Flags were to remain at half-staff until 6 p.m. on Tuesday, September 1. Parton's family announced she died in Nashville at age 80.
+
+The president ordered U.S. flags flown at half-staff nationwide for seven days, and governors in other states issued similar orders. NHPR noted the ways America celebrated and mourned the country music star in Nashville and beyond.

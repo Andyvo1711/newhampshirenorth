@@ -15,4 +15,5 @@ tags:
   - Portsmouth
   - Exhibitions
 ---
-The New Hampshire Art Association in Portsmouth scheduled a free artist talk on Sunday, November 22, from 1 to 3 p.m. Each artist has a solo exhibition at the association during November and was set to discuss the exhibitions, their artistic practices and abstraction.
+
+The New Hampshire Art Association in Portsmouth scheduled a free artist talk for Sunday, November 22, from 1 to 3 p.m. Each of the featured artists has a solo exhibition at the association during November and was set to talk about their exhibitions, artistic practices and abstraction. The Portsmouth association hosts rotating exhibitions by member artists.

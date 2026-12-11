@@ -15,6 +15,9 @@ tags:
   - Truck Series
   - Loudon
 ---
-The NASCAR weekend at Loudon also produced a Truck Series regular-season championship for Layne Riggs, who clinched with a dramatic double-overtime win. In the Modified Tour's Mohegan Sun 100, Jonathan McKennedy won on a last-lap pass.
 
-The track has announced that the 2027 NASCAR playoff weekend will include the Mohegan Sun 100 on September 25 alongside Truck and Cup events.
+The NASCAR weekend at New Hampshire Motor Speedway in Loudon also produced a Craftsman Truck Series regular-season championship for Layne Riggs, who clinched the title with a dramatic double-overtime win. In the NASCAR Whelen Modified Tour's Mohegan Sun 100, Jonathan McKennedy won on a last-lap pass.
+
+The weekend's Cup race, the Dollar Tree 301, was won by Ryan Blaney, who beat Bubba Wallace by 0.586 seconds on August 23. Denny Hamlin clinched the Cup Series regular-season championship with a seventh-place finish.
+
+Looking ahead, the speedway says the 2027 NASCAR playoff weekend will include the Mohegan Sun 100 on September 25, alongside Truck and Cup events. The track's Gift of Lights drive-through show began its 16th season on Thanksgiving.

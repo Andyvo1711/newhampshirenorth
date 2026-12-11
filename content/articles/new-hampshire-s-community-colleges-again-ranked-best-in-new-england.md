@@ -15,6 +15,11 @@ tags:
   - Education
   - Rankings
 ---
-The Community College System of New Hampshire again ranks as the best in New England and among the top 10 nationally, according to a new WalletHub report. Gov. Kelly Ayotte celebrated the ranking on August 26.
 
-CCSNH chancellor-elect Dr. Chuck Lloyd said the rankings are based on quality, outcomes and affordability. The recognition came two months before Ayotte proposed a Community College Promise Program that would offer free tuition to eligible students from families earning up to $100,000.
+The Community College System of New Hampshire again ranks as the best in New England and among the top 10 in the nation, according to a new WalletHub report. Gov. Kelly Ayotte celebrated the ranking on August 26 and highlighted the system's role in building the workforce.
+
+"Our CCSNH students, faculty, and staff are talented, hardworking, and dedicated to building a stronger future for our state," Ayotte said. Dr. Chuck Lloyd, then chancellor-elect, said the rankings are based on quality, outcomes and affordability. "That is what we strive to provide for New Hampshire students and the state's skilled workforce and economy."
+
+The system has seven colleges: Great Bay Community College in Portsmouth, Lakes Region Community College in Laconia, Manchester Community College, Nashua Community College, NHTI in Concord, River Valley Community College in Claremont, Lebanon and Keene, and White Mountains Community College in Berlin and Littleton. CCSNH serves more than 25,000 students statewide.
+
+Two months later, Ayotte and Lloyd, by then chancellor, proposed a Community College Promise Program offering free tuition to eligible students from families earning up to $100,000, to be included in the governor's FY28-29 budget.

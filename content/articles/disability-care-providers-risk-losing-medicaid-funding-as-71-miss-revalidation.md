@@ -15,6 +15,9 @@ tags:
   - Disability
   - Healthcare
 ---
+
 Seventy-one New Hampshire disability care providers had not yet revalidated with Medicaid as of November 20, putting their funding at risk, NHPR reported.
 
-Revalidation is a required periodic step for providers who bill Medicaid. The report highlights concerns about continuity of care for people with developmental disabilities should any provider lose payment eligibility.
+Revalidation is a periodic requirement for providers who bill Medicaid, confirming they continue to meet enrollment standards. Providers that fail to complete it can lose payment eligibility, which would threaten services for people with developmental disabilities who rely on them.
+
+The warning comes amid broader financial strain on the state's health and human services providers. Earlier this fall Easterseals New Hampshire reversed planned cuts to adult day programs after advocates objected, and Dartmouth Health and Cheshire Medical Center announced layoffs. Concerns about Medicaid funding have been a recurring theme in the state, where hospitals and mental health providers have criticized federal cuts.

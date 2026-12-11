@@ -15,6 +15,9 @@ tags:
   - Hospitals
   - Finance
 ---
-Dartmouth Health posted an operating loss of $76.42 million in fiscal 2026, according to an unaudited filing reported by NHPR on December 3. The report cited rising labor and medication costs.
 
-The health system laid off 124 employees and eliminated 303 open positions in September, then 51 more in health information management as it outsources the function to Conifer Health Solutions, with more positions ending around January 10, 2027. Dr. Joanne Conroy, CEO since 2017, will retire next summer, the Boston Globe reported December 8.
+Dartmouth Health posted an operating loss of $76.42 million in fiscal 2026, according to an unaudited filing reported by NHPR on December 3, which cited rising labor and medication costs. The figure follows a $63.5 million deficit the system reported for the first half of the year.
+
+The Lebanon-based nonprofit announced in September that it had laid off 124 employees and eliminated 303 open positions across Dartmouth Hitchcock Medical Center and Dartmouth Hitchcock Clinics Southern Region. Of the layoffs, 113 were at the medical center, which has just over 10,000 positions. The system said operating expenses had grown 12 percent, outpacing patient revenues, and that insurers "are paying less and taking longer to pay." Programs affected included Tele-ICU and Tele-ED and the New England Alliance for Health. In April, the system created an Acceleration to Transformation Office to review spending.
+
+In November, Dartmouth Health laid off 51 employees in health information management as it outsources the function to Conifer Health Solutions, and more positions are expected to end around January 10, 2027. The Boston Globe reported on December 8 that CEO Dr. Joanne Conroy, who has led the system since 2017, will retire next summer.

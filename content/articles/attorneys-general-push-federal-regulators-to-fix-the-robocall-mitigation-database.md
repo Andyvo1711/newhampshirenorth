@@ -15,4 +15,7 @@ tags:
   - FCC
   - Consumer Protection
 ---
-Attorney General John Formella joined a bipartisan coalition of 49 attorneys general calling on the Federal Communications Commission to improve the Robocall Mitigation Database, a tool used to combat illegal robocalls. The November 24 announcement followed a similar push in September to strengthen "Know Your Upstream Provider" rules.
+
+Attorney General John Formella joined a bipartisan coalition of 49 attorneys general calling on the Federal Communications Commission to improve the Robocall Mitigation Database, a registry of voice service providers' efforts to prevent illegal robocalls. The November 24 announcement followed a September 22 push to strengthen "Know Your Upstream Provider" rules, and a July call for a further crackdown.
+
+Formella has also warned of scams including fake court text messages and, in September, highlighted a law with new protections against cryptocurrency ATM scams.

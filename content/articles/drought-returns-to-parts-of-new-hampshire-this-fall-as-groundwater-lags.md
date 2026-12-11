@@ -15,6 +15,11 @@ tags:
   - Groundwater
   - Private Wells
 ---
-Drought returned to parts of New Hampshire this fall, NHPR and Valley News reported in mid-September. An August 27 National Weather Service statement said drought coverage had expanded across New Hampshire and Maine over the previous month, and a September 24 update described conditions as moderate to abnormally dry in New Hampshire, with groundwater recharge lagging and significant deficits lingering in parts of the state.
 
-About half of New Hampshire residents rely on private wells. The state's Emergency Drought Assistance Program was reactivated in January with a $1.5 million grant from the Drinking Water and Groundwater Trust Fund to help eligible well owners.
+It has been more than a year since all of New Hampshire was completely drought-free, and drought has returned to a central swath of the state as fall approaches, the Valley News reported in mid-September, while parts of the southeast and Seacoast never recovered. As of early September, more than half of the state was in moderate drought and about 41 percent was abnormally dry, according to the U.S. Drought Monitor. The drought area stretched across central and eastern New Hampshire as of September 8, with the North Country and southwest listed as abnormally dry.
+
+State Climatologist Mary Stampone said that even last winter's close-to-average snowfall wasn't enough. "What we're seeing when we get these multi-year drought periods is that the amount of snow we get or the way we get our precipitation in the winter isn't enough to help us recover from the previous season's drought," she said. Snowpack researcher Eric Kelsey of Plymouth State University said the snow was "dry," with a low snow water equivalent, which limited its effect on groundwater.
+
+The 2025 drought began in mid-August and peaked at just over half of the state in extreme drought in mid-October. Stampone said both rain and dry weather are becoming more concentrated, allowing droughts to take hold quickly. National Weather Service statements on August 27 and September 24 described expanding coverage and lingering groundwater deficits in parts of the state.
+
+About half of New Hampshire residents rely on private wells. The Emergency Drought Assistance Program, reactivated in January with a $1.5 million grant from the Drinking Water and Groundwater Trust Fund, helps eligible low-income well owners restore their water supply, and more than 200 wells went dry during the 2025 drought.

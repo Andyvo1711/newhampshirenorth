@@ -15,6 +15,9 @@ tags:
   - Tolls
   - NHDOT
 ---
-Starting December 1, motorists traveling New Hampshire toll facilities without an E-ZPass transponder have 14 days to pay online, up from seven days, the Department of Transportation announced.
 
-Signage will be updated at the toll plazas in Bedford, Hooksett, Dover, Rochester and Hampton on weekdays through December 14, with brief daytime lane closures. Bedford's work will be done at night. Payments can be made at ezpassnh.com.
+Starting December 1, motorists traveling through New Hampshire toll facilities without an E-ZPass transponder have 14 days to pay online, up from seven days, the Department of Transportation and NH E-ZPass announced. Payments can be made online at ezpassnh.com.
+
+To reflect the longer window, the department will update signs at toll facilities in Bedford, Hooksett, Dover, Rochester and Hampton on weekdays through Monday, December 14. The work will require brief daytime lane closures at each location, while Bedford's sign updates will be done at night because of the sign locations and number of lanes. Motorists are reminded to follow work-zone speed limits and signage.
+
+The change comes before a higher toll for out-of-state drivers takes effect. Under a transportation law the Legislature enacted over Gov. Kelly Ayotte's veto in August, cars without a New Hampshire E-ZPass will be billed $2 instead of $1 at tolls beginning January 1. Drivers can obtain a New Hampshire E-ZPass even if they do not live in the state.

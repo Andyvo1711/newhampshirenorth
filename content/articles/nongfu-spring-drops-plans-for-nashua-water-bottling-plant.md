@@ -15,6 +15,9 @@ tags:
   - Nongfu Spring
   - Manufacturing
 ---
-Nongfu Spring has dropped plans to build a water bottling operation in Nashua, according to a report from New Hampshire Business Review republished by NHPR on November 19.
 
-A listing that went up in October shows 334,200 square feet of space available on 23 acres. The proposed purchase had drawn scrutiny; NHPR reported in 2025 on documents showing heavy state involvement in the land deal.
+Nongfu Spring has dropped plans to build a water bottling operation in Nashua, according to a report from New Hampshire Business Review that NHPR republished on November 19.
+
+A listing that went up in October shows 334,200 square feet of space available on 23 acres, an indication that the property is back on the market. The proposed project had drawn scrutiny. In 2025, NHPR reported on documents showing heavy state involvement in a land purchase in Nashua by a Chinese-owned company, and the state later moved to protect New Hampshire from foreign adversaries. Gov. Kelly Ayotte signed executive orders in October 2025 on that subject.
+
+The decision leaves a large, rare industrial-scale parcel in the Gate City to be marketed to another buyer. Neither the company nor the state had announced a replacement tenant as of the report.

@@ -17,4 +17,4 @@ tags:
 ---
 Wildcat Mountain in Pinkham Notch was set to open Saturday, December 5, for the 2026-27 season with expert terrain only, according to resort listings.
 
-Tenney Mountain in Plymouth plans to open December 18 after making improvements this year, Unofficial Networks reported on December 4. Both follow Black Mountain's record-early November 25 opening.
+Tenney Mountain in Plymouth plans to open December 18 after making improvements this year, Unofficial Networks reported on December 4. Both follow Black Mountain's November 25 opening as the first area in the state to run lifts this season.

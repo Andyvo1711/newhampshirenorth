@@ -15,6 +15,11 @@ tags:
   - Drinking Water
   - Attorney General
 ---
-New Hampshire has received a $7.278 million payment from 3M Company under a settlement resolving claims by public drinking water providers affected by PFAS contamination, Attorney General John Formella announced August 27. The payment brings the state's total recovery from four PFAS-related settlements to more than $43 million.
 
-The money goes into the state's Drinking Water and Groundwater Trust Fund to help public water systems address contamination, with payments expected through at least 2033. Formella said the state's litigation against manufacturers of PFAS and firefighting foam continues.
+New Hampshire has received a $7.278 million payment from 3M Company as part of a settlement resolving claims by public drinking water providers affected by PFAS contamination, Attorney General John Formella announced on August 27. The payment brings the state's total recovery from four PFAS-related settlements to more than $43 million, with additional payments expected to continue through at least 2033.
+
+The money will be deposited into the New Hampshire Drinking Water and Groundwater Trust Fund and distributed to help public water systems address PFAS contamination in their sources. "These settlement funds bring a critical stream of revenue to the State to assist our public water systems in addressing PFAS contamination in their water sources so Granite Staters have access to safe, clean drinking water," Formella said.
+
+The payments result from the state's ongoing litigation against manufacturers of PFAS and aqueous film-forming foam, known as AFFF. Formella said the state has more work to do. "We will not stop fighting until these polluters pay their fair share to clean up the mess they created and protect the health of our citizens."
+
+Earlier in the summer the state also received a PFAS settlement for public water systems from BASF Corporation. The same fund supports emergency drought assistance for private well owners, which the state reopened in January with a $1.5 million grant.

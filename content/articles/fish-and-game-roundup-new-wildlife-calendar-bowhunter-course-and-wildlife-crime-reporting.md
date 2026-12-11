@@ -15,4 +15,7 @@ tags:
   - Conservation
   - Hunter Education
 ---
-New Hampshire Fish and Game released its 2027 New Hampshire Wildlife Calendar on October 1, and on October 14 urged residents to help protect the state's wild resources by reporting wildlife crime. On November 19 the department announced an all-new online Bowhunter Education course, and it opened registration for snowmobile and OHRV safety classes in October and November.
+
+New Hampshire Fish and Game released its 2027 New Hampshire Wildlife Calendar on October 1, available at the department's Concord headquarters and online ahead of the holidays. On October 14 the department urged residents to report wildlife crime through Operation Game Thief, noting that "each of our Conservation Officers covers a lot of territory, and they are spread very thin, so information reported by the public can really make a difference," according to Maj. David Walsh, who coordinates the program. The hotline is for wildlife crime, not nuisance wildlife or questions about regulations, and callers should give the date, time, type of violation, vehicle description and location.
+
+On November 19 the department announced an all-new online Bowhunter Education course. Participants must be at least 12 years old to become certified in basic Bowhunter Education and New Hampshire's all-around Hunter Education course, which provides firearms and archery certification. Hunter education is funded through a federal excise tax on firearms, ammunition and archery equipment. Registration for snowmobile and OHRV safety classes also opened in October and November.

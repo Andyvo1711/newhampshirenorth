@@ -16,6 +16,9 @@ tags:
   - NHDOT
   - Safety
 ---
-The New Hampshire Department of Transportation reminded hikers, ice climbers, skiers, snowshoers and snowmobilers on December 10 not to leave vehicles on the side of state-maintained highways.
 
-The department advises checking newengland511.org for road conditions, clearing snow and frost from vehicles, and slowing down on wet, snowy or icy roads, noting that posted speed limits apply only in ideal conditions.
+The New Hampshire Department of Transportation reminded hikers, ice climbers, skiers, snowshoers, snowmobilers and other backcountry visitors on December 10 not to leave their vehicles on the side of state-maintained highways. The department encourages winter visitors to enjoy the state's recreational opportunities "in a safe and respectful manner."
+
+Before traveling, drivers should check newengland511.org for road conditions, traffic cameras and incident updates, clear all snow and frost from their vehicles, and stay alert to road conditions. "Posted speed limits apply only in ideal conditions," the department said, so drivers should slow down when roads are wet, snow-covered, icy or visibility is reduced, and increase following distance.
+
+Weather and road conditions can differ significantly from visitors' home areas, so planning ahead is critical. The reminder came as New Hampshire's ski season got underway, with Black Mountain opening November 25 and Wildcat set to open December 5.
