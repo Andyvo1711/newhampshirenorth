@@ -56,6 +56,9 @@ export default function WhiteMountains({ feature, notes }: WhiteMountainsProps) 
         <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-3">
           {notes.map((note, i) => (
             <Link key={note.slug} href={`/article/${note.slug}`} className="group block">
+              <div className="relative mb-4 aspect-[3/2] w-full overflow-hidden bg-granite/40">
+                <SafeImage src={note.image} alt={note.title} fill sizes="(min-width: 640px) 33vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+              </div>
               <p className="mono-label text-[11px] text-copper">MOUNTAIN NOTE {String(i + 1).padStart(2, "0")}</p>
               <h4 className="mt-2 font-serif text-xl leading-snug text-frost transition group-hover:text-amber">{note.title}</h4>
               <p className="mono-label mt-3 text-[10px] text-mist">{formatDateShort(note.date)}</p>

@@ -30,182 +30,55 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return buildMetadata({ title: meta.label, description: meta.description, path: `/category/${meta.slug}` });
 }
 
+type HeroTone = { bg: string; title: string; body: string; label: string; meta: string; border: string };
+
+const LIGHT: HeroTone = { bg: "bg-snow", title: "text-ink group-hover:text-copper", body: "text-ink-soft", label: "text-copper", meta: "text-ink-soft/70", border: "border-granite/25" };
+const FROST: HeroTone = { ...LIGHT, bg: "bg-frost" };
+const DARK = (bg: string): HeroTone => ({ bg, title: "text-frost group-hover:text-amber", body: "text-frost/70", label: "text-amber", meta: "text-mist", border: "border-line-dark" });
+
+const HERO_TONES: Partial<Record<Category, HeroTone>> = {
+  "new-hampshire": LIGHT,
+  politics: FROST,
+  business: DARK("bg-slate"),
+  technology: DARK("bg-slate"),
+  environment: DARK("bg-night"),
+  travel: LIGHT,
+  "beauty-wellness": FROST,
+  sports: LIGHT,
+  culture: DARK("bg-pine-dark"),
+  opinion: FROST,
+};
+
+const HERO_LABELS: Partial<Record<Category, string>> = {
+  politics: "Lead Policy Story",
+  environment: "White Mountains Dispatch",
+  opinion: "Featured Essay",
+};
+
 function CategoryHero({ category, featured }: { category: Category; featured: Article }) {
-  if (category === "new-hampshire") {
-    return (
-      <div className="bg-snow py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,0.45fr)_1fr]">
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-granite/20">
-              <SafeImage src={featured.image} alt={featured.title} fill orientation="portrait" sizes="40vw" className="object-cover transition duration-700 group-hover:scale-105" />
-            </div>
-            <div className="flex flex-col justify-center">
-              <p className="mono-label text-[11px] text-copper">{featured.location ?? "Statewide"}</p>
-              <h2 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-4xl">{featured.title}</h2>
-              <p className="mt-4 max-w-lg font-sans text-base leading-relaxed text-ink-soft">{featured.excerpt}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-    );
-  }
+  const tone = HERO_TONES[category];
+  if (!tone) return null;
+  const label = HERO_LABELS[category] ?? featured.location ?? "New Hampshire";
 
-  if (category === "politics") {
-    return (
-      <div className="border-b border-granite/25 bg-frost py-14 lg:py-20">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-[2fr_1fr] lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group block border-r-0 border-granite/25 lg:border-r lg:pr-10">
-            <p className="mono-label text-[11px] text-copper">Lead Policy Story</p>
-            <h2 className="mt-3 font-serif text-3xl leading-tight text-ink transition group-hover:text-copper sm:text-4xl">
-              {featured.title}
-            </h2>
-            <p className="mt-4 max-w-2xl font-sans text-base leading-relaxed text-ink-soft">{featured.excerpt}</p>
-            <p className="mono-label mt-4 text-[10px] text-ink-soft/70">
-              {featured.author} &middot; {formatDateShort(featured.date)}
-            </p>
-          </Link>
-          <div className="border border-copper/40 bg-snow p-6">
-            <p className="mono-label border border-copper/60 px-2 py-1 text-[10px] text-copper inline-block">What It Means</p>
-            <p className="mt-4 font-sans text-sm leading-relaxed text-ink-soft">{featured.excerpt}</p>
+  return (
+    <div className={`border-b ${tone.border} ${tone.bg} py-12 lg:py-16`}>
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
+        <Link href={`/article/${featured.slug}`} className="group grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.25fr_1fr] lg:gap-12">
+          <div className="relative aspect-[3/2] w-full overflow-hidden bg-granite/30">
+            <SafeImage src={featured.image} alt={featured.title} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
           </div>
-        </div>
+          <div className="flex flex-col justify-center">
+            <p className={`mono-label text-[11px] ${tone.label}`}>{label}</p>
+            <h2 className={`mt-3 font-serif text-3xl leading-tight transition sm:text-4xl ${tone.title}`}>{featured.title}</h2>
+            <p className={`mt-4 max-w-lg font-sans text-base leading-relaxed ${tone.body}`}>{featured.excerpt}</p>
+            <p className={`mono-label mt-5 text-[10px] ${tone.meta}`}>
+              {featured.author} &middot; {formatDateShort(featured.date)} &middot; {featured.readingTime} min
+            </p>
+          </div>
+        </Link>
       </div>
-    );
-  }
-
-  if (category === "business" || category === "technology") {
-    return (
-      <div className="border-b border-line-dark bg-slate py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <p className="mono-label flex flex-wrap gap-x-6 gap-y-2 border-b border-line-dark pb-4 text-[11px] text-mist">
-            <span>Work</span>
-            <span>Housing</span>
-            <span>Growth</span>
-            <span>Main Street</span>
-            <span>Technology</span>
-          </p>
-          <Link href={`/article/${featured.slug}`} className="group mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1fr]">
-            <div className="relative aspect-[4/3] w-full overflow-hidden bg-granite/40">
-              <SafeImage src={featured.image} alt={featured.title} fill sizes="50vw" className="object-cover transition duration-700 group-hover:scale-105" />
-            </div>
-            <div className="flex flex-col justify-center">
-              <SectionLabel category={featured.category} location={featured.location} tone="light" />
-              <h2 className="mt-3 font-serif text-3xl leading-tight text-frost sm:text-4xl">{featured.title}</h2>
-              <p className="mt-4 max-w-lg font-sans text-base leading-relaxed text-frost/70">{featured.excerpt}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  if (category === "environment") {
-    return (
-      <Link href={`/article/${featured.slug}`} className="group relative block aspect-[21/9] w-full overflow-hidden bg-night">
-        <SafeImage src={featured.image} alt={featured.title} fill sizes="100vw" className="object-cover transition duration-700 group-hover:scale-105" />
-        <div className="absolute inset-0 bg-gradient-to-t from-night/90 via-night/25 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10">
-          <p className="mono-label text-[11px] text-amber">White Mountains Dispatch</p>
-          <h2 className="mt-3 max-w-2xl font-serif text-3xl leading-tight text-frost sm:text-5xl">{featured.title}</h2>
-        </div>
-      </Link>
-    );
-  }
-
-  if (category === "travel") {
-    return (
-      <div className="bg-snow py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group block">
-            <div className="relative aspect-[21/9] w-full overflow-hidden bg-ink/10">
-              <SafeImage src={featured.image} alt={featured.title} fill sizes="100vw" className="object-cover transition duration-700 group-hover:scale-105" />
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-copper" />
-            </div>
-            <p className="mono-label mt-6 text-[11px] text-copper">{featured.location ?? "Seacoast"}</p>
-            <h2 className="mt-2 max-w-2xl font-serif text-3xl leading-tight text-ink sm:text-4xl">{featured.title}</h2>
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  if (category === "beauty-wellness") {
-    return (
-      <div className="bg-frost py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,0.55fr)_1fr]">
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-ink/10">
-              <SafeImage src={featured.image} alt={featured.title} fill sizes="40vw" orientation="portrait" className="object-cover transition duration-700 group-hover:scale-105" />
-            </div>
-            <div className="flex flex-col justify-center">
-              <p className="mono-label text-[11px] text-copper">{featured.location ?? "New Hampshire"}</p>
-              <h2 className="mt-3 font-serif text-3xl leading-tight text-ink sm:text-4xl">{featured.title}</h2>
-              <p className="mt-4 max-w-lg font-sans text-base leading-relaxed text-ink-soft">{featured.excerpt}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  if (category === "sports") {
-    return (
-      <div className="bg-snow py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group grid grid-cols-1 gap-8 lg:grid-cols-2">
-            <div className="relative aspect-[3/2] w-full overflow-hidden bg-ink/10">
-              <SafeImage src={featured.image} alt={featured.title} fill sizes="50vw" className="object-cover transition duration-700 group-hover:scale-105" />
-              <span className="mono-label absolute left-0 top-0 bg-ink px-3 py-1.5 text-[11px] text-snow">01</span>
-            </div>
-            <div className="flex flex-col justify-center border-t-2 border-copper pt-4 lg:border-t-0 lg:pt-0">
-              <h2 className="font-serif text-3xl leading-tight text-ink sm:text-4xl">{featured.title}</h2>
-              <p className="mt-4 max-w-lg font-sans text-base leading-relaxed text-ink-soft">{featured.excerpt}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  if (category === "culture") {
-    return (
-      <div className="bg-pine-dark py-12 lg:py-16">
-        <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
-          <Link href={`/article/${featured.slug}`} className="group grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,0.6fr)_1fr]">
-            <div className="relative aspect-[3/4] w-full overflow-hidden bg-granite/40">
-              <SafeImage src={featured.image} alt={featured.title} fill sizes="40vw" orientation="portrait" className="object-cover transition duration-700 group-hover:scale-105" />
-            </div>
-            <div className="flex flex-col justify-center">
-              <p className="mono-label text-[11px] text-amber">{featured.location ?? "New Hampshire"}</p>
-              <h2 className="mt-3 font-serif text-3xl leading-tight text-frost sm:text-4xl">{featured.title}</h2>
-              <p className="mt-4 max-w-lg font-sans text-base leading-relaxed text-frost/70">{featured.excerpt}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  if (category === "opinion") {
-    return (
-      <div className="bg-frost py-14 lg:py-20">
-        <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="mono-label text-[11px] text-copper">Featured Essay</p>
-          <h2 className="mt-4">
-            <Link href={`/article/${featured.slug}`} className="font-serif text-3xl italic leading-tight text-ink transition hover:text-copper sm:text-5xl">
-              {featured.title}
-            </Link>
-          </h2>
-          <p className="mt-5 font-sans text-base leading-relaxed text-ink-soft">{featured.excerpt}</p>
-          <p className="mono-label mt-4 text-[10px] text-ink-soft/70">
-            {featured.author} &middot; {formatDateShort(featured.date)}
-          </p>
-        </div>
-      </div>
-    );
-  }
-
-  return null;
+    </div>
+  );
 }
 
 export default async function CategoryPage({ params, searchParams }: PageProps) {

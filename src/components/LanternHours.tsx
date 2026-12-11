@@ -28,7 +28,7 @@ export default function LanternHours({ vertical, horizontal, calendar }: Lantern
 
         <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,0.5fr)_1fr]">
           <Link href={`/article/${vertical.slug}`} className="group block">
-            <div className="relative aspect-[3/4] w-full overflow-hidden bg-granite/40">
+            <div className="relative aspect-[4/5] w-full overflow-hidden bg-granite/40">
               <SafeImage
                 src={vertical.image}
                 alt={vertical.title}
@@ -42,7 +42,7 @@ export default function LanternHours({ vertical, horizontal, calendar }: Lantern
             <h3 className="mt-2 font-serif text-2xl leading-tight text-frost transition group-hover:text-amber">{vertical.title}</h3>
           </Link>
 
-          <div>
+          <div className="flex flex-col justify-between">
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
               {horizontal.map((article) => (
                 <Link key={article.slug} href={`/article/${article.slug}`} className="group block">

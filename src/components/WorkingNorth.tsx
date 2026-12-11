@@ -46,6 +46,9 @@ export default function WorkingNorth({ feature, supporting, brief }: WorkingNort
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
             {supporting.map((article) => (
               <Link key={article.slug} href={`/article/${article.slug}`} className="group block">
+                <div className="relative mb-3 aspect-[3/2] w-full overflow-hidden bg-granite/40">
+                  <SafeImage src={article.image} alt={article.title} fill sizes="(min-width: 1024px) 22vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+                </div>
                 <SectionLabel category={article.category} location={article.location} tone="light" />
                 <h4 className="mt-2 font-serif text-lg leading-snug text-frost transition group-hover:text-amber">{article.title}</h4>
                 <p className="mono-label mt-2 text-[10px] text-mist">{formatDateShort(article.date)}</p>
@@ -53,7 +56,7 @@ export default function WorkingNorth({ feature, supporting, brief }: WorkingNort
             ))}
           </div>
 
-          <div className="border border-line-dark p-6">
+          <div className="flex flex-col justify-center border border-line-dark p-6">
             <p className="mono-label text-[11px] text-copper">Economic Brief</p>
             <Link href={`/article/${brief.slug}`} className="group mt-3 block">
               <h4 className="font-serif text-xl leading-snug text-frost transition group-hover:text-amber">{brief.title}</h4>

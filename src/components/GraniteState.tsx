@@ -20,14 +20,13 @@ export default function GraniteState({ featured, rows }: GraniteStateProps) {
           </h2>
         </div>
 
-        <Link href={`/article/${featured.slug}`} className="group mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,0.45fr)_1fr]">
-          <div className="relative aspect-[4/5] w-full overflow-hidden bg-granite/20">
+        <Link href={`/article/${featured.slug}`} className="group mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[1.25fr_1fr] lg:items-center">
+          <div className="relative aspect-[3/2] w-full overflow-hidden bg-granite/20">
             <SafeImage
               src={featured.image}
               alt={featured.title}
               fill
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              orientation="portrait"
+              sizes="(min-width: 1024px) 55vw, 100vw"
               className="object-cover transition duration-700 group-hover:scale-105"
             />
           </div>
@@ -43,18 +42,17 @@ export default function GraniteState({ featured, rows }: GraniteStateProps) {
           </div>
         </Link>
 
-        <div className="mt-12 divide-y divide-granite/20 border-t border-granite/25">
+        <div className="mt-12 grid grid-cols-1 gap-8 border-t border-granite/25 pt-10 sm:grid-cols-3">
           {rows.map((article) => (
-            <Link key={article.slug} href={`/article/${article.slug}`} className="group grid grid-cols-[1fr_auto] items-center gap-4 py-5">
-              <div>
-                <SectionLabel category={article.category} location={article.location} />
-                <h4 className="mt-1.5 font-serif text-xl leading-snug text-ink transition group-hover:text-copper">
-                  {article.title}
-                </h4>
+            <Link key={article.slug} href={`/article/${article.slug}`} className="group block">
+              <div className="relative aspect-[3/2] w-full overflow-hidden bg-granite/20">
+                <SafeImage src={article.image} alt={article.title} fill sizes="(min-width: 640px) 33vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
               </div>
-              <span className="mono-label hidden shrink-0 text-[10px] text-ink-soft/70 sm:block">
-                {formatDateShort(article.date)}
-              </span>
+              <div className="mt-3">
+                <SectionLabel category={article.category} location={article.location} />
+                <h4 className="mt-1.5 font-serif text-xl leading-snug text-ink transition group-hover:text-copper">{article.title}</h4>
+                <p className="mono-label mt-2 text-[10px] text-ink-soft/70">{formatDateShort(article.date)}</p>
+              </div>
             </Link>
           ))}
         </div>

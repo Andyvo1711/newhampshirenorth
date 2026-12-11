@@ -50,13 +50,16 @@ export default function WinterGame({ feature, rest }: WinterGameProps) {
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
             {rest.map((article) => (
               <Link key={article.slug} href={`/article/${article.slug}`} className="group block">
+                <div className="relative mb-3 aspect-[3/2] w-full overflow-hidden bg-granite/20">
+                  <SafeImage src={article.image} alt={article.title} fill sizes="(min-width: 640px) 22vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+                </div>
                 <h4 className="font-serif text-lg leading-snug text-ink transition group-hover:text-copper">{article.title}</h4>
                 <p className="mono-label mt-2 text-[10px] text-ink-soft/70">{formatDateShort(article.date)}</p>
               </Link>
             ))}
           </div>
 
-          <div className="border border-granite/30 bg-slate px-5 py-4">
+          <div className="self-start border border-granite/30 bg-slate px-5 py-4">
             <p className="mono-label text-[10px] text-mist">Sample Scoreboard &middot; Static Example Data</p>
             <ul className="mt-3 flex flex-col gap-2">
               {SAMPLE_SCORES.map((row) => (
