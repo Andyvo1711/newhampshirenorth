@@ -215,7 +215,8 @@ export default async function CategoryPage({ params, searchParams }: PageProps) 
   if (!meta) notFound();
 
   const articles = getArticlesByCategory(meta.slug);
-  const [featured, ...rest] = articles;
+  const pinned = articles.find((article) => article.featured);
+  const [featured, ...rest] = pinned ? [pinned, ...articles.filter((article) => article !== pinned)] : articles;
   const result = paginate(rest, page, DEFAULT_PAGE_SIZE);
 
   return (

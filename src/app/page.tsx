@@ -1,6 +1,7 @@
 import {
   getAllArticles,
   getArticlesByCategory,
+  getFeaturedArticles,
   getArticlesByLocation,
   getLatestArticles,
 } from "@/lib/articles";
@@ -44,7 +45,10 @@ function getTownArticles(limit: number): Article[] {
 
 export default function HomePage() {
   const allArticles = getAllArticles();
-  const latest = getLatestArticles(8);
+  const pinned = getFeaturedArticles(1)[0];
+  const latest = pinned
+    ? [pinned, ...getLatestArticles(9).filter((article) => article.slug !== pinned.slug)].slice(0, 8)
+    : getLatestArticles(8);
   const [reportLead, ...reportPool] = latest;
   const reportMedium = reportPool.slice(0, 2);
   const reportCompact = reportPool.slice(2, 6);
