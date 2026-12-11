@@ -1,29 +1,30 @@
 import type { Metadata } from "next";
-import { Fraunces, Public_Sans, Roboto_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Northline from "@/components/Northline";
 import Footer from "@/components/Footer";
 import { buildMetadata, buildOrganizationJsonLd, buildWebsiteJsonLd } from "@/lib/metadata";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+const fraunces = localFont({
+  src: [
+    { path: "./fonts/fraunces-latin-wght-normal.woff2", style: "normal", weight: "100 900" },
+    { path: "./fonts/fraunces-latin-wght-italic.woff2", style: "italic", weight: "100 900" },
+  ],
   variable: "--font-fraunces",
   display: "swap",
 });
 
-const publicSans = Public_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const publicSans = localFont({
+  src: "./fonts/public-sans-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-public-sans",
   display: "swap",
 });
 
-const robotoMono = Roboto_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const robotoMono = localFont({
+  src: "./fonts/roboto-mono-latin-wght-normal.woff2",
+  weight: "100 700",
   variable: "--font-roboto-mono",
   display: "swap",
 });
