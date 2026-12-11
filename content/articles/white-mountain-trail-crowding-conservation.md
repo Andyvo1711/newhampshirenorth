@@ -8,7 +8,7 @@ authorRole: "Environment Reporter"
 category: "environment"
 location: "North Conway"
 image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80"
-featured: false
+featured: true
 breaking: false
 tags:
   - White Mountains
