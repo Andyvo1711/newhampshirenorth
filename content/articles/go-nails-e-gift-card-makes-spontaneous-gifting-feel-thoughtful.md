@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-makes-spontaneous-gifting-feel-thoughtful"
 excerpt: "Spontaneous can still be thoughtful when the gift is beauty and self-care."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 tags: []

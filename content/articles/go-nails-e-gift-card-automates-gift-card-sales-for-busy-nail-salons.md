@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-automates-gift-card-sales-for-busy-nail-salons"
 excerpt: "Customers can buy salon gift cards online on their own, any time, giving nail businesses early payment and a new source of clients."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
